@@ -1,0 +1,51 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,1.0,Recommendation Systems Engineer with 6.0 yrs; TF-IDF sim=0.274; behavioral mult=0.94; response rate 0.91
+CAND_0000001,2,0.2973,Backend Engineer with 6.9 yrs; TF-IDF sim=0.128; behavioral mult=0.63; response rate 0.34
+CAND_0000027,3,0.2645,DevOps Engineer with 3.9 yrs; TF-IDF sim=0.096; behavioral mult=0.76; response rate 0.58
+CAND_0000014,4,0.2421,Frontend Engineer with 8.4 yrs; TF-IDF sim=0.090; behavioral mult=0.75; response rate 0.80
+CAND_0000021,5,0.2164,Project Manager with 14.5 yrs; TF-IDF sim=0.150; behavioral mult=0.40; response rate 0.49
+CAND_0000032,6,0.2154,.NET Developer with 8.1 yrs; TF-IDF sim=0.098; behavioral mult=0.62; response rate 0.69
+CAND_0000011,7,0.1923,QA Engineer with 2.0 yrs; TF-IDF sim=0.096; behavioral mult=0.57; response rate 0.56
+CAND_0000023,8,0.1771,Software Engineer with 3.7 yrs; TF-IDF sim=0.079; behavioral mult=0.64; response rate 0.57
+CAND_0000025,9,0.1713,Frontend Engineer with 7.3 yrs; TF-IDF sim=0.058; behavioral mult=0.85; response rate 0.74
+CAND_0000048,10,0.1689,Mobile Developer with 9.7 yrs; TF-IDF sim=0.061; behavioral mult=0.80; response rate 0.65
+CAND_0000015,11,0.1622,Software Engineer with 5.4 yrs; TF-IDF sim=0.085; behavioral mult=0.55; response rate 0.32
+CAND_0000044,12,0.151,Frontend Engineer with 5.7 yrs; TF-IDF sim=0.097; behavioral mult=0.46; response rate 0.66
+CAND_0000038,13,0.1449,Java Developer with 6.7 yrs; TF-IDF sim=0.077; behavioral mult=0.56; response rate 0.20
+CAND_0000035,14,0.1402,Full Stack Developer with 4.3 yrs; TF-IDF sim=0.087; behavioral mult=0.48; response rate 0.34
+CAND_0000045,15,0.1267,Project Manager with 12.2 yrs; TF-IDF sim=0.049; behavioral mult=0.78; response rate 0.62
+CAND_0000010,16,0.1246,Data Engineer with 4.6 yrs; TF-IDF sim=0.067; behavioral mult=0.57; response rate 0.40
+CAND_0000022,17,0.119,Mechanical Engineer with 1.1 yrs; TF-IDF sim=0.061; behavioral mult=0.60; response rate 0.27
+CAND_0000043,18,0.1123,Cloud Engineer with 8.3 yrs; TF-IDF sim=0.097; behavioral mult=0.36; response rate 0.04
+CAND_0000007,19,0.1117,Civil Engineer with 5.5 yrs; TF-IDF sim=0.052; behavioral mult=0.67; response rate 0.62
+CAND_0000024,20,0.1089,HR Manager with 7.5 yrs; TF-IDF sim=0.051; behavioral mult=0.66; response rate 0.78
+CAND_0000009,21,0.1064,Mechanical Engineer with 11.0 yrs; TF-IDF sim=0.060; behavioral mult=0.56; response rate 0.53
+CAND_0000019,22,0.104,Project Manager with 6.5 yrs; TF-IDF sim=0.061; behavioral mult=0.54; response rate 0.34
+CAND_0000039,23,0.098,Marketing Manager with 3.9 yrs; TF-IDF sim=0.050; behavioral mult=0.62; response rate 0.52
+CAND_0000016,24,0.0907,Accountant with 5.3 yrs; TF-IDF sim=0.055; behavioral mult=0.53; response rate 0.64
+CAND_0000002,25,0.0896,Operations Manager with 12.5 yrs; TF-IDF sim=0.072; behavioral mult=0.40; response rate 0.29
+CAND_0000018,26,0.0874,Frontend Engineer with 6.6 yrs; TF-IDF sim=0.070; behavioral mult=0.41; response rate 0.16
+CAND_0000026,27,0.082,Graphic Designer with 6.8 yrs; TF-IDF sim=0.062; behavioral mult=0.44; response rate 0.59
+CAND_0000030,28,0.0789,Marketing Manager with 10.0 yrs; TF-IDF sim=0.058; behavioral mult=0.46; response rate 0.66
+CAND_0000049,29,0.0759,Mechanical Engineer with 11.8 yrs; TF-IDF sim=0.039; behavioral mult=0.65; response rate 0.59
+CAND_0000042,30,0.0741,HR Manager with 5.0 yrs; TF-IDF sim=0.058; behavioral mult=0.43; response rate 0.58
+CAND_0000004,31,0.0731,Marketing Manager with 3.8 yrs; TF-IDF sim=0.056; behavioral mult=0.45; response rate 0.26
+CAND_0000003,32,0.073,Customer Support with 1.1 yrs; TF-IDF sim=0.047; behavioral mult=0.53; response rate 0.46
+CAND_0000034,33,0.0718,Business Analyst with 14.5 yrs; TF-IDF sim=0.061; behavioral mult=0.40; response rate 0.15
+CAND_0000005,34,0.0698,Accountant with 11.0 yrs; TF-IDF sim=0.055; behavioral mult=0.43; response rate 0.37
+CAND_0000020,35,0.0645,Mechanical Engineer with 6.3 yrs; TF-IDF sim=0.054; behavioral mult=0.42; response rate 0.55
+CAND_0000033,36,0.0622,Graphic Designer with 8.6 yrs; TF-IDF sim=0.050; behavioral mult=0.44; response rate 0.08
+CAND_0000006,37,0.0571,Business Analyst with 6.0 yrs; TF-IDF sim=0.053; behavioral mult=0.39; response rate 0.12
+CAND_0000013,38,0.0543,Civil Engineer with 1.1 yrs; TF-IDF sim=0.038; behavioral mult=0.53; response rate 0.28
+CAND_0000046,39,0.0534,Mechanical Engineer with 7.8 yrs; TF-IDF sim=0.039; behavioral mult=0.51; response rate 0.41
+CAND_0000041,40,0.0514,Operations Manager with 13.7 yrs; TF-IDF sim=0.045; behavioral mult=0.43; response rate 0.07
+CAND_0000037,41,0.0473,Business Analyst with 14.3 yrs; TF-IDF sim=0.037; behavioral mult=0.49; response rate 0.78
+CAND_0000036,42,0.047,Project Manager with 11.3 yrs; TF-IDF sim=0.041; behavioral mult=0.44; response rate 0.40
+CAND_0000040,43,0.0464,Customer Support with 1.6 yrs; TF-IDF sim=0.034; behavioral mult=0.53; response rate 0.46
+CAND_0000017,44,0.0414,Accountant with 12.3 yrs; TF-IDF sim=0.050; behavioral mult=0.34; response rate 0.27
+CAND_0000050,45,0.0408,Business Analyst with 13.5 yrs; TF-IDF sim=0.043; behavioral mult=0.38; response rate 0.42
+CAND_0000029,46,0.0358,Business Analyst with 7.2 yrs; TF-IDF sim=0.051; behavioral mult=0.30; response rate 0.12
+CAND_0000028,47,0.0246,Operations Manager with 1.1 yrs; TF-IDF sim=0.028; behavioral mult=0.45; response rate 0.14
+CAND_0000047,48,0.0214,Project Manager with 2.4 yrs; TF-IDF sim=0.024; behavioral mult=0.50; response rate 0.39
+CAND_0000008,49,0.018,Operations Manager with 3.6 yrs; TF-IDF sim=0.029; behavioral mult=0.38; response rate 0.42
+CAND_0000012,50,0.0,Operations Manager with 1.1 yrs; TF-IDF sim=0.021; behavioral mult=0.30; response rate 0.16

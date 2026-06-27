@@ -1,0 +1,51 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,1.0,Recommendation Systems Engineer with 6.0 yrs; title=5 skill=20 career=13 behav=11 interact=3; honeypot=CLEAN; resp_rate=0.91
+CAND_0000001,2,0.7067,Backend Engineer with 6.9 yrs; title=12 skill=13 career=6 behav=6 interact=0; honeypot=CLEAN; resp_rate=0.34
+CAND_0000010,3,0.6217,Data Engineer with 4.6 yrs; title=12 skill=12 career=8 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.40
+CAND_0000015,4,0.6103,Software Engineer with 5.4 yrs; title=12 skill=9 career=9 behav=4 interact=0; honeypot=CLEAN; resp_rate=0.32
+CAND_0000043,5,0.5341,Cloud Engineer with 8.3 yrs; title=2 skill=18 career=6 behav=2 interact=0; honeypot=CLEAN; resp_rate=0.04
+CAND_0000014,6,0.4988,Frontend Engineer with 8.4 yrs; title=2 skill=10 career=8 behav=6 interact=0; honeypot=CLEAN; resp_rate=0.80
+CAND_0000027,7,0.4669,DevOps Engineer with 3.9 yrs; title=12 skill=11 career=0 behav=7 interact=0; honeypot=CLEAN; resp_rate=0.58
+CAND_0000026,8,0.4145,Graphic Designer with 6.8 yrs; title=2 skill=5 career=9 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.59
+CAND_0000019,9,0.4103,Project Manager with 6.5 yrs; title=2 skill=6 career=9 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.34
+CAND_0000020,10,0.3861,Mechanical Engineer with 6.3 yrs; title=2 skill=7 career=6 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.55
+CAND_0000032,11,0.3782,.NET Developer with 8.1 yrs; title=2 skill=8 career=2 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.69
+CAND_0000023,12,0.3771,Software Engineer with 3.7 yrs; title=12 skill=0 career=8 behav=6 interact=0; honeypot=CLEAN; resp_rate=0.57
+CAND_0000046,13,0.3308,Mechanical Engineer with 7.8 yrs; title=2 skill=4 career=6 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.41
+CAND_0000016,14,0.3283,Accountant with 5.3 yrs; title=2 skill=0 career=6 behav=8 interact=0; honeypot=CLEAN; resp_rate=0.64
+CAND_0000033,15,0.3259,Graphic Designer with 8.6 yrs; title=2 skill=2 career=5 behav=7 interact=0; honeypot=CLEAN; resp_rate=0.08
+CAND_0000025,16,0.3219,Frontend Engineer with 7.3 yrs; title=2 skill=3 career=4 behav=6 interact=0; honeypot=CLEAN; resp_rate=0.74
+CAND_0000048,17,0.3146,Mobile Developer with 9.7 yrs; title=2 skill=4 career=6 behav=7 interact=0; honeypot=CLEAN; resp_rate=0.65
+CAND_0000007,18,0.3049,Civil Engineer with 5.5 yrs; title=2 skill=0 career=5 behav=8 interact=0; honeypot=CLEAN; resp_rate=0.62
+CAND_0000044,19,0.2999,Frontend Engineer with 5.7 yrs; title=2 skill=5 career=3 behav=4 interact=0; honeypot=CLEAN; resp_rate=0.66
+CAND_0000039,20,0.2871,Marketing Manager with 3.9 yrs; title=2 skill=4 career=9 behav=6 interact=0; honeypot=CLEAN; resp_rate=0.52
+CAND_0000024,21,0.2812,HR Manager with 7.5 yrs; title=2 skill=5 career=0 behav=7 interact=0; honeypot=CLEAN; resp_rate=0.78
+CAND_0000035,22,0.2805,Full Stack Developer with 4.3 yrs; title=2 skill=6 career=3 behav=4 interact=0; honeypot=CLEAN; resp_rate=0.34
+CAND_0000002,23,0.2683,Operations Manager with 12.5 yrs; title=2 skill=6 career=6 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.29
+CAND_0000018,24,0.2657,Frontend Engineer with 6.6 yrs; title=2 skill=0 career=8 behav=2 interact=0; honeypot=CLEAN; resp_rate=0.16
+CAND_0000030,25,0.265,Marketing Manager with 10.0 yrs; title=2 skill=0 career=8 behav=6 interact=0; honeypot=CLEAN; resp_rate=0.66
+CAND_0000045,26,0.2646,Project Manager with 12.2 yrs; title=2 skill=2 career=8 behav=7 interact=0; honeypot=CLEAN; resp_rate=0.62
+CAND_0000037,27,0.2607,Business Analyst with 14.3 yrs; title=2 skill=6 career=8 behav=6 interact=0; honeypot=CLEAN; resp_rate=0.78
+CAND_0000042,28,0.2567,HR Manager with 5.0 yrs; title=2 skill=0 career=5 behav=4 interact=0; honeypot=CLEAN; resp_rate=0.58
+CAND_0000041,29,0.2554,Operations Manager with 13.7 yrs; title=2 skill=4 career=8 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.07
+CAND_0000029,30,0.2531,Business Analyst with 7.2 yrs; title=2 skill=0 career=5 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.12
+CAND_0000011,31,0.2413,QA Engineer with 2.0 yrs; title=2 skill=5 career=8 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.56
+CAND_0000050,32,0.2412,Business Analyst with 13.5 yrs; title=2 skill=4 career=6 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.42
+CAND_0000049,33,0.2346,Mechanical Engineer with 11.8 yrs; title=2 skill=3 career=7 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.59
+CAND_0000006,34,0.229,Business Analyst with 6.0 yrs; title=2 skill=0 career=6 behav=2 interact=0; honeypot=CLEAN; resp_rate=0.12
+CAND_0000022,35,0.2235,Mechanical Engineer with 1.1 yrs; title=2 skill=4 career=8 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.27
+CAND_0000009,36,0.2232,Mechanical Engineer with 11.0 yrs; title=2 skill=0 career=8 behav=3 interact=0; honeypot=CLEAN; resp_rate=0.53
+CAND_0000036,37,0.2099,Project Manager with 11.3 yrs; title=2 skill=0 career=8 behav=5 interact=0; honeypot=CLEAN; resp_rate=0.40
+CAND_0000005,38,0.2019,Accountant with 11.0 yrs; title=2 skill=0 career=3 behav=7 interact=0; honeypot=CLEAN; resp_rate=0.37
+CAND_0000038,39,0.1861,Java Developer with 6.7 yrs; title=2 skill=10 career=6 behav=6 interact=0; honeypot=FLAGGED(0.5); resp_rate=0.20
+CAND_0000013,40,0.1834,Civil Engineer with 1.1 yrs; title=2 skill=3 career=6 behav=6 interact=0; honeypot=CLEAN; resp_rate=0.28
+CAND_0000040,41,0.1781,Customer Support with 1.6 yrs; title=2 skill=4 career=7 behav=3 interact=0; honeypot=CLEAN; resp_rate=0.46
+CAND_0000012,42,0.1745,Operations Manager with 1.1 yrs; title=2 skill=6 career=6 behav=2 interact=0; honeypot=CLEAN; resp_rate=0.16
+CAND_0000004,43,0.1519,Marketing Manager with 3.8 yrs; title=2 skill=0 career=7 behav=2 interact=0; honeypot=CLEAN; resp_rate=0.26
+CAND_0000017,44,0.148,Accountant with 12.3 yrs; title=2 skill=0 career=7 behav=2 interact=0; honeypot=CLEAN; resp_rate=0.27
+CAND_0000034,45,0.1121,Business Analyst with 14.5 yrs; title=2 skill=2 career=6 behav=2 interact=0; honeypot=CLEAN; resp_rate=0.15
+CAND_0000008,46,0.101,Operations Manager with 3.6 yrs; title=2 skill=2 career=0 behav=4 interact=0; honeypot=CLEAN; resp_rate=0.42
+CAND_0000021,47,0.0868,Project Manager with 14.5 yrs; title=2 skill=12 career=5 behav=4 interact=0; honeypot=FLAGGED(0.4); resp_rate=0.49
+CAND_0000003,48,0.0662,Customer Support with 1.1 yrs; title=2 skill=4 career=0 behav=4 interact=0; honeypot=CLEAN; resp_rate=0.46
+CAND_0000028,49,0.0353,Operations Manager with 1.1 yrs; title=2 skill=0 career=2 behav=3 interact=0; honeypot=CLEAN; resp_rate=0.14
+CAND_0000047,50,0.0,Project Manager with 2.4 yrs; title=2 skill=0 career=0 behav=3 interact=0; honeypot=CLEAN; resp_rate=0.39

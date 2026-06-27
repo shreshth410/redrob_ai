@@ -1,0 +1,51 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,1.0,Recommendation Systems Engineer with 6.0 yrs; 12 core skills matched; response rate 0.91; title=15.0 skill=25.0 exp=15.0 career=15.0 behav=14.6
+CAND_0000001,2,0.7802,Backend Engineer with 6.9 yrs; 14 core skills matched; response rate 0.34; title=10.0 skill=25.0 exp=15.0 career=9.0 behav=9.0
+CAND_0000043,3,0.5705,Cloud Engineer with 8.3 yrs; 10 core skills matched; response rate 0.04; title=2.0 skill=17.9 exp=15.0 career=13.0 behav=4.2
+CAND_0000015,4,0.5658,Software Engineer with 5.4 yrs; 4 core skills matched; response rate 0.32; title=10.0 skill=7.0 exp=15.0 career=13.0 behav=6.8
+CAND_0000014,5,0.4889,Frontend Engineer with 8.4 yrs; 3 core skills matched; response rate 0.80; title=2.0 skill=8.3 exp=15.0 career=11.0 behav=9.7
+CAND_0000010,6,0.4587,Data Engineer with 4.6 yrs; 7 core skills matched; response rate 0.40; title=8.0 skill=11.8 exp=10.0 career=7.0 behav=6.9
+CAND_0000038,7,0.4317,Java Developer with 6.7 yrs; 5 core skills matched; response rate 0.20; title=2.0 skill=9.8 exp=15.0 career=6.0 behav=8.9
+CAND_0000026,8,0.4141,Graphic Designer with 6.8 yrs; 4 core skills matched; response rate 0.59; title=1.0 skill=6.6 exp=15.0 career=11.0 behav=6.7
+CAND_0000019,9,0.3909,Project Manager with 6.5 yrs; 2 core skills matched; response rate 0.34; title=1.0 skill=3.9 exp=15.0 career=13.0 behav=5.7
+CAND_0000020,10,0.3821,Mechanical Engineer with 6.3 yrs; 3 core skills matched; response rate 0.55; title=1.0 skill=6.0 exp=15.0 career=9.0 behav=6.9
+CAND_0000025,11,0.3684,Frontend Engineer with 7.3 yrs; 2 core skills matched; response rate 0.74; title=0.0 skill=3.1 exp=15.0 career=9.0 behav=9.8
+CAND_0000037,12,0.3596,Business Analyst with 14.3 yrs; 4 core skills matched; response rate 0.78; title=1.0 skill=6.4 exp=6.0 career=15.0 behav=7.8
+CAND_0000007,13,0.3521,Civil Engineer with 5.5 yrs; 1 core skills matched; response rate 0.62; title=1.0 skill=1.9 exp=15.0 career=7.0 behav=10.8
+CAND_0000048,14,0.3484,Mobile Developer with 9.7 yrs; 1 core skills matched; response rate 0.65; title=0.0 skill=1.7 exp=10.0 career=13.0 behav=10.7
+CAND_0000023,15,0.3441,Software Engineer with 3.7 yrs; 1 core skills matched; response rate 0.57; title=8.0 skill=1.9 exp=6.0 career=9.0 behav=10.2
+CAND_0000045,16,0.3373,Project Manager with 12.2 yrs; 2 core skills matched; response rate 0.62; title=1.0 skill=2.5 exp=6.0 career=15.0 behav=10.0
+CAND_0000016,17,0.3329,Accountant with 5.3 yrs; 0 core skills matched; response rate 0.64; title=1.0 skill=0.0 exp=15.0 career=7.0 behav=11.2
+CAND_0000021,18,0.3311,Project Manager with 14.5 yrs; 7 core skills matched; response rate 0.49; title=1.0 skill=10.0 exp=6.0 career=11.0 behav=6.1
+CAND_0000032,19,0.3265,.NET Developer with 8.1 yrs; 4 core skills matched; response rate 0.69; title=0.0 skill=8.4 exp=15.0 career=2.0 behav=8.4
+CAND_0000036,20,0.3219,Project Manager with 11.3 yrs; 0 core skills matched; response rate 0.40; title=1.0 skill=0.0 exp=10.0 career=15.0 behav=7.4
+CAND_0000027,21,0.3156,DevOps Engineer with 3.9 yrs; 5 core skills matched; response rate 0.58; title=8.0 skill=9.5 exp=6.0 career=0.0 behav=9.4
+CAND_0000033,22,0.3139,Graphic Designer with 8.6 yrs; 2 core skills matched; response rate 0.08; title=1.0 skill=2.9 exp=15.0 career=4.0 behav=9.9
+CAND_0000002,23,0.3033,Operations Manager with 12.5 yrs; 3 core skills matched; response rate 0.29; title=1.0 skill=5.5 exp=6.0 career=13.0 behav=6.5
+CAND_0000046,24,0.3017,Mechanical Engineer with 7.8 yrs; 1 core skills matched; response rate 0.41; title=1.0 skill=1.8 exp=15.0 career=6.0 behav=8.1
+CAND_0000041,25,0.3009,Operations Manager with 13.7 yrs; 3 core skills matched; response rate 0.07; title=1.0 skill=4.0 exp=6.0 career=13.0 behav=7.8
+CAND_0000035,26,0.2882,Full Stack Developer with 4.3 yrs; 5 core skills matched; response rate 0.34; title=2.0 skill=9.6 exp=10.0 career=2.0 behav=7.3
+CAND_0000039,27,0.2873,Marketing Manager with 3.9 yrs; 2 core skills matched; response rate 0.52; title=1.0 skill=3.4 exp=6.0 career=11.0 behav=9.4
+CAND_0000042,28,0.273,HR Manager with 5.0 yrs; 0 core skills matched; response rate 0.58; title=1.0 skill=0.0 exp=15.0 career=7.0 behav=6.7
+CAND_0000018,29,0.2712,Frontend Engineer with 6.6 yrs; 0 core skills matched; response rate 0.16; title=0.0 skill=0.0 exp=15.0 career=11.0 behav=3.5
+CAND_0000030,30,0.2686,Marketing Manager with 10.0 yrs; 0 core skills matched; response rate 0.66; title=1.0 skill=0.0 exp=10.0 career=11.0 behav=7.4
+CAND_0000029,31,0.2685,Business Analyst with 7.2 yrs; 0 core skills matched; response rate 0.12; title=1.0 skill=0.0 exp=15.0 career=7.0 behav=6.3
+CAND_0000024,32,0.2619,HR Manager with 7.5 yrs; 2 core skills matched; response rate 0.78; title=1.0 skill=2.9 exp=15.0 career=0.0 behav=10.0
+CAND_0000034,33,0.2498,Business Analyst with 14.5 yrs; 2 core skills matched; response rate 0.15; title=1.0 skill=3.0 exp=6.0 career=15.0 behav=3.0
+CAND_0000005,34,0.2464,Accountant with 11.0 yrs; 1 core skills matched; response rate 0.37; title=1.0 skill=2.5 exp=10.0 career=4.0 behav=10.2
+CAND_0000050,35,0.2409,Business Analyst with 13.5 yrs; 2 core skills matched; response rate 0.42; title=1.0 skill=4.6 exp=6.0 career=9.0 behav=6.7
+CAND_0000009,36,0.2391,Mechanical Engineer with 11.0 yrs; 0 core skills matched; response rate 0.53; title=1.0 skill=0.0 exp=10.0 career=11.0 behav=5.1
+CAND_0000011,37,0.2195,QA Engineer with 2.0 yrs; 4 core skills matched; response rate 0.56; title=0.0 skill=6.4 exp=2.0 career=9.0 behav=8.3
+CAND_0000044,38,0.2194,Frontend Engineer with 5.7 yrs; 1 core skills matched; response rate 0.66; title=2.0 skill=1.7 exp=15.0 career=2.0 behav=4.9
+CAND_0000049,39,0.2129,Mechanical Engineer with 11.8 yrs; 1 core skills matched; response rate 0.59; title=1.0 skill=1.4 exp=10.0 career=6.0 behav=6.7
+CAND_0000006,40,0.2085,Business Analyst with 6.0 yrs; 1 core skills matched; response rate 0.12; title=1.0 skill=1.3 exp=15.0 career=4.0 behav=3.5
+CAND_0000004,41,0.1962,Marketing Manager with 3.8 yrs; 1 core skills matched; response rate 0.26; title=1.0 skill=2.1 exp=6.0 career=11.0 behav=3.8
+CAND_0000022,42,0.1489,Mechanical Engineer with 1.1 yrs; 2 core skills matched; response rate 0.27; title=1.0 skill=3.4 exp=2.0 career=7.0 behav=6.9
+CAND_0000013,43,0.1236,Civil Engineer with 1.1 yrs; 3 core skills matched; response rate 0.28; title=1.0 skill=4.9 exp=2.0 career=2.0 behav=8.5
+CAND_0000017,44,0.1232,Accountant with 12.3 yrs; 0 core skills matched; response rate 0.27; title=1.0 skill=0.0 exp=6.0 career=9.0 behav=2.4
+CAND_0000008,45,0.0854,Operations Manager with 3.6 yrs; 2 core skills matched; response rate 0.42; title=1.0 skill=2.3 exp=6.0 career=0.0 behav=6.2
+CAND_0000028,46,0.071,Operations Manager with 1.1 yrs; 0 core skills matched; response rate 0.14; title=1.0 skill=0.0 exp=2.0 career=5.0 behav=6.4
+CAND_0000040,47,0.0611,Customer Support with 1.6 yrs; 2 core skills matched; response rate 0.46; title=1.0 skill=3.4 exp=2.0 career=2.0 behav=5.3
+CAND_0000012,48,0.0555,Operations Manager with 1.1 yrs; 3 core skills matched; response rate 0.16; title=1.0 skill=5.1 exp=2.0 career=2.0 behav=3.2
+CAND_0000003,49,0.0118,Customer Support with 1.1 yrs; 1 core skills matched; response rate 0.46; title=1.0 skill=1.6 exp=2.0 career=0.0 behav=5.3
+CAND_0000047,50,0.0,Project Manager with 2.4 yrs; 1 core skills matched; response rate 0.39; title=1.0 skill=1.2 exp=2.0 career=0.0 behav=4.8
